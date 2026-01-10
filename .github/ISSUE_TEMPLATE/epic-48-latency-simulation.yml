@@ -1,0 +1,75 @@
+name: Epic - Latency simulation
+description: Template for Latency simulation.
+title: "[EPIC] Latency simulation"
+labels: ["type/epic", "area/sim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 7
+        Priority: P3
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Simulate per-venue latency offsets.
+        
+            ## Scope
+            In scope:
+            - Latency config
+        - Event delay handling
+        
+            Out of scope:
+            - Network jitter modeling
+        
+            ## Acceptance Criteria
+            - [ ] Latency applied in sim
+        - [ ] Tests for delay
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Latency config
+        - Event delay handling
+        
+            Out of scope:
+            - Network jitter modeling
+        
+            ## Acceptance Criteria
+            - [ ] Latency applied in sim
+        - [ ] Tests for delay
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Latency applied in sim
+        - [ ] Tests for delay
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

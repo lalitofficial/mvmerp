@@ -1,0 +1,75 @@
+name: Epic - Feature pipeline from snapshots
+description: Template for Feature pipeline from snapshots.
+title: "[EPIC] Feature pipeline from snapshots"
+labels: ["type/epic", "area/research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 6
+        Priority: P3
+        Effort: L
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Build feature extraction from L2/L3 snapshots.
+        
+            ## Scope
+            In scope:
+            - Feature set definition
+        - Extraction pipeline
+        
+            Out of scope:
+            - Production feature store
+        
+            ## Acceptance Criteria
+            - [ ] Features reproducible
+        - [ ] Documented feature list
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Feature set definition
+        - Extraction pipeline
+        
+            Out of scope:
+            - Production feature store
+        
+            ## Acceptance Criteria
+            - [ ] Features reproducible
+        - [ ] Documented feature list
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Features reproducible
+        - [ ] Documented feature list
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

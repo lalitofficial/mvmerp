@@ -1,0 +1,75 @@
+name: Epic - RL routing track
+description: Template for RL routing track.
+title: "[EPIC] RL routing track"
+labels: ["type/epic", "area/research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 7
+        Priority: P3
+        Effort: XL
+        Risk: High
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add RL environment for routing research.
+        
+            ## Scope
+            In scope:
+            - Gym-like environment
+        - Reward definition
+        
+            Out of scope:
+            - Production training
+        
+            ## Acceptance Criteria
+            - [ ] Baseline agent runs
+        - [ ] Results logged
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Gym-like environment
+        - Reward definition
+        
+            Out of scope:
+            - Production training
+        
+            ## Acceptance Criteria
+            - [ ] Baseline agent runs
+        - [ ] Results logged
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Baseline agent runs
+        - [ ] Results logged
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

@@ -1,0 +1,75 @@
+name: Epic - L2 VenueBook
+description: Template for L2 VenueBook.
+title: "[EPIC] L2 VenueBook"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Implement L2 price level representation and snapshots.
+        
+            ## Scope
+            In scope:
+            - Depth map
+        - Best bid/ask
+        
+            Out of scope:
+            - L3 queues
+        
+            ## Acceptance Criteria
+            - [ ] Snapshot API returns top levels
+        - [ ] Best bid/ask invariants hold
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Depth map
+        - Best bid/ask
+        
+            Out of scope:
+            - L3 queues
+        
+            ## Acceptance Criteria
+            - [ ] Snapshot API returns top levels
+        - [ ] Best bid/ask invariants hold
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Snapshot API returns top levels
+        - [ ] Best bid/ask invariants hold
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

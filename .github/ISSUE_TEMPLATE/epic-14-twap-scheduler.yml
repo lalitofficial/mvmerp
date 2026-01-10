@@ -1,0 +1,75 @@
+name: Epic - TWAP Scheduler
+description: Template for TWAP Scheduler.
+title: "[EPIC] TWAP Scheduler"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Implement TWAP scheduling for child orders.
+        
+            ## Scope
+            In scope:
+            - Bucket schedule
+        - Clip sizing rules
+        
+            Out of scope:
+            - VWAP/POV
+        
+            ## Acceptance Criteria
+            - [ ] Buckets align to time window
+        - [ ] Child sizes respect constraints
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Bucket schedule
+        - Clip sizing rules
+        
+            Out of scope:
+            - VWAP/POV
+        
+            ## Acceptance Criteria
+            - [ ] Buckets align to time window
+        - [ ] Child sizes respect constraints
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Buckets align to time window
+        - [ ] Child sizes respect constraints
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

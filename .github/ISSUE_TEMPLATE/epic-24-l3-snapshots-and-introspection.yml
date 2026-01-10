@@ -1,0 +1,75 @@
+name: Epic - L3 snapshots and introspection
+description: Template for L3 snapshots and introspection.
+title: "[EPIC] L3 snapshots and introspection"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 2
+        Priority: P1
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Expose L3 snapshot and L2 derived views.
+        
+            ## Scope
+            In scope:
+            - L3 snapshot export
+        - L2 derived snapshot
+        
+            Out of scope:
+            - Historical snapshot storage
+        
+            ## Acceptance Criteria
+            - [ ] Snapshot API returns expected structure
+        - [ ] L2 derived is consistent
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - L3 snapshot export
+        - L2 derived snapshot
+        
+            Out of scope:
+            - Historical snapshot storage
+        
+            ## Acceptance Criteria
+            - [ ] Snapshot API returns expected structure
+        - [ ] L2 derived is consistent
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Snapshot API returns expected structure
+        - [ ] L2 derived is consistent
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

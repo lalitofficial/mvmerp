@@ -1,0 +1,73 @@
+name: Epic - Volume estimation for participation
+description: Template for Volume estimation for participation.
+title: "[EPIC] Volume estimation for participation"
+labels: ["type/epic", "area/metrics"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 5
+        Priority: P3
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Estimate market volume for participation scheduling.
+        
+            ## Scope
+            In scope:
+            - Interval volume metrics
+        
+            Out of scope:
+            - Real-time data
+        
+            ## Acceptance Criteria
+            - [ ] Volume estimates available
+        - [ ] Participation metrics derived
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Interval volume metrics
+        
+            Out of scope:
+            - Real-time data
+        
+            ## Acceptance Criteria
+            - [ ] Volume estimates available
+        - [ ] Participation metrics derived
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Volume estimates available
+        - [ ] Participation metrics derived
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

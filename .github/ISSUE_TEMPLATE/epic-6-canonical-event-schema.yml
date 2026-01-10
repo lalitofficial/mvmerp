@@ -1,0 +1,75 @@
+name: Epic - Canonical Event schema
+description: Template for Canonical Event schema.
+title: "[EPIC] Canonical Event schema"
+labels: ["type/epic", "area/data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Define the canonical Event schema for normalized market data.
+        
+            ## Scope
+            In scope:
+            - Event dataclass
+        - Schema validation hooks
+        
+            Out of scope:
+            - Schema registry
+        
+            ## Acceptance Criteria
+            - [ ] Event fields match docs
+        - [ ] Schema validation available in code
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Event dataclass
+        - Schema validation hooks
+        
+            Out of scope:
+            - Schema registry
+        
+            ## Acceptance Criteria
+            - [ ] Event fields match docs
+        - [ ] Schema validation available in code
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Event fields match docs
+        - [ ] Schema validation available in code
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+    validations:
+      required: false

@@ -1,0 +1,100 @@
+name: Epic
+description: Large body of work with measurable acceptance criteria.
+title: "[EPIC] "
+labels: ["type/epic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for multi-sprint initiatives. Keep acceptance criteria testable.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      placeholder: One-sentence outcome statement.
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      options:
+        - Phase 0
+        - Phase 1
+        - Phase 2
+        - Phase 3
+        - Phase 4
+        - Phase 5
+        - Phase 6
+        - Phase 7
+        - Cross-Cutting
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Data
+        - Market
+        - Execution
+        - SOR
+        - Sim
+        - Metrics
+        - Config
+        - Tests
+        - Docs
+        - Scripts
+        - Notebooks
+        - Infra
+        - Research
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Include in-scope and out-of-scope items.
+      placeholder: |
+        In scope:
+        -
+
+        Out of scope:
+        -
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Checklist of verifiable outcomes.
+      placeholder: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      placeholder: Links to blocking issues or external dependencies.
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      placeholder: Links to docs or designs.
+    validations:
+      required: false

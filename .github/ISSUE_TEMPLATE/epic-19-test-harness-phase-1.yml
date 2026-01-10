@@ -1,0 +1,75 @@
+name: Epic - Test harness (Phase 1)
+description: Template for Test harness (Phase 1).
+title: "[EPIC] Test harness (Phase 1)"
+labels: ["type/epic", "area/tests"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P1
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add core unit tests for replay and matching.
+        
+            ## Scope
+            In scope:
+            - ReplayEngine tests
+        - MatchingEngine tests
+        
+            Out of scope:
+            - Full coverage
+        
+            ## Acceptance Criteria
+            - [ ] pytest covers core paths
+        - [ ] Invariant tests included
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - ReplayEngine tests
+        - MatchingEngine tests
+        
+            Out of scope:
+            - Full coverage
+        
+            ## Acceptance Criteria
+            - [ ] pytest covers core paths
+        - [ ] Invariant tests included
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] pytest covers core paths
+        - [ ] Invariant tests included
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

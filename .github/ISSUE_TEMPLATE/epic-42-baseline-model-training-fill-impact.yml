@@ -1,0 +1,75 @@
+name: Epic - Baseline model training (fill/impact)
+description: Template for Baseline model training (fill/impact).
+title: "[EPIC] Baseline model training (fill/impact)"
+labels: ["type/epic", "area/research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 6
+        Priority: P3
+        Effort: L
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Train baseline fill and impact models offline.
+        
+            ## Scope
+            In scope:
+            - Training scripts
+        - Baseline metrics
+        
+            Out of scope:
+            - Advanced models
+        
+            ## Acceptance Criteria
+            - [ ] Models train reproducibly
+        - [ ] Metrics logged
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Training scripts
+        - Baseline metrics
+        
+            Out of scope:
+            - Advanced models
+        
+            ## Acceptance Criteria
+            - [ ] Models train reproducibly
+        - [ ] Metrics logged
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Models train reproducibly
+        - [ ] Metrics logged
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

@@ -1,0 +1,77 @@
+name: Epic - L3 tests and invariants
+description: Template for L3 tests and invariants.
+title: "[EPIC] L3 tests and invariants"
+labels: ["type/epic", "area/tests"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 2
+        Priority: P1
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add unit tests for L3 queue behavior and invariants.
+        
+            ## Scope
+            In scope:
+            - Partial fills
+        - Queue order
+        - Cancel edge cases
+        
+            Out of scope:
+            - Performance benchmarks
+        
+            ## Acceptance Criteria
+            - [ ] Core L3 scenarios covered
+        - [ ] Invariant checks included
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Partial fills
+        - Queue order
+        - Cancel edge cases
+        
+            Out of scope:
+            - Performance benchmarks
+        
+            ## Acceptance Criteria
+            - [ ] Core L3 scenarios covered
+        - [ ] Invariant checks included
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Core L3 scenarios covered
+        - [ ] Invariant checks included
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

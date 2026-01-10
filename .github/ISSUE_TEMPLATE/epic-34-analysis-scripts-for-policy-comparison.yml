@@ -1,0 +1,48 @@
+name: Epic - Analysis scripts for policy comparison
+description: Template for Analysis scripts for policy comparison.
+title: "[EPIC] Analysis scripts for policy comparison"
+labels: ["type/epic", "area/scripts"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 4
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add analysis scripts for policy deltas.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+        - Baseline comparison output
+        
+        Out of scope:
+        - Advanced analytics
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Script outputs delta report
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/METRICS.md
+    validations:
+      required: false

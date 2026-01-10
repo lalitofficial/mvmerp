@@ -1,0 +1,73 @@
+name: Epic - Determinism and seeding
+description: Template for Determinism and seeding.
+title: "[EPIC] Determinism and seeding"
+labels: ["type/epic", "area/sim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Cross-Cutting
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Ensure deterministic runs with explicit seeding.
+        
+            ## Scope
+            In scope:
+            - Seed handling in synthetic and scheduling
+        
+            Out of scope:
+            - Randomized routing
+        
+            ## Acceptance Criteria
+            - [ ] Seeded runs reproducible
+        - [ ] Seed documented in config
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Seed handling in synthetic and scheduling
+        
+            Out of scope:
+            - Randomized routing
+        
+            ## Acceptance Criteria
+            - [ ] Seeded runs reproducible
+        - [ ] Seed documented in config
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Seeded runs reproducible
+        - [ ] Seed documented in config
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+    validations:
+      required: false

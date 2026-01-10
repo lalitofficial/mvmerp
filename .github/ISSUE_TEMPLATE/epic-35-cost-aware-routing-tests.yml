@@ -1,0 +1,48 @@
+name: Epic - Cost-aware routing tests
+description: Template for Cost-aware routing tests.
+title: "[EPIC] Cost-aware routing tests"
+labels: ["type/epic", "area/tests"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 4
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Test cost-aware routing determinism.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+        - Unit tests for ranking
+        
+        Out of scope:
+        - Property-based tests
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Tests validate expected routing
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/SMART_ROUTER.md
+    validations:
+      required: false

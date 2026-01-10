@@ -1,0 +1,75 @@
+name: Epic - Performance profiling
+description: Template for Performance profiling.
+title: "[EPIC] Performance profiling"
+labels: ["type/epic", "area/infra"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Cross-Cutting
+        Priority: P3
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add profiling hooks for simulation performance.
+        
+            ## Scope
+            In scope:
+            - Timing hooks
+        - Simple profiling report
+        
+            Out of scope:
+            - Optimization work
+        
+            ## Acceptance Criteria
+            - [ ] Perf report available
+        - [ ] Hooks do not affect results
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Timing hooks
+        - Simple profiling report
+        
+            Out of scope:
+            - Optimization work
+        
+            ## Acceptance Criteria
+            - [ ] Perf report available
+        - [ ] Hooks do not affect results
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Perf report available
+        - [ ] Hooks do not affect results
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

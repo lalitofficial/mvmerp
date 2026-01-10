@@ -1,0 +1,72 @@
+name: Epic - Scheduling experiments
+description: Template for Scheduling experiments.
+title: "[EPIC] Scheduling experiments"
+labels: ["type/epic", "area/notebooks"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 5
+        Priority: P3
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Compare TWAP/VWAP/POV outcomes.
+        
+            ## Scope
+            In scope:
+            - Experiment notebook
+        - Metrics comparison
+        
+            Out of scope:
+            - Live dashboards
+        
+            ## Acceptance Criteria
+            - [ ] Plots and results saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Experiment notebook
+        - Metrics comparison
+        
+            Out of scope:
+            - Live dashboards
+        
+            ## Acceptance Criteria
+            - [ ] Plots and results saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Plots and results saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

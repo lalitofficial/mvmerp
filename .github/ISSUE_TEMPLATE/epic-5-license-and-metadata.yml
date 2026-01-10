@@ -1,0 +1,73 @@
+name: Epic - License and metadata
+description: Template for License and metadata.
+title: "[EPIC] License and metadata"
+labels: ["type/epic", "area/docs"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 0
+        Priority: P2
+        Effort: XS
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add license and repository metadata.
+        
+            ## Scope
+            In scope:
+            - MIT LICENSE
+        
+            Out of scope:
+            - Legal review
+        
+            ## Acceptance Criteria
+            - [ ] LICENSE file present
+        - [ ] README license section matches
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - MIT LICENSE
+        
+            Out of scope:
+            - Legal review
+        
+            ## Acceptance Criteria
+            - [ ] LICENSE file present
+        - [ ] README license section matches
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] LICENSE file present
+        - [ ] README license section matches
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - README.md
+    validations:
+      required: false

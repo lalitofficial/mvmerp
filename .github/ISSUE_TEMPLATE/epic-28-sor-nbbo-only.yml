@@ -1,0 +1,75 @@
+name: Epic - SOR NBBO_ONLY
+description: Template for SOR NBBO_ONLY.
+title: "[EPIC] SOR NBBO_ONLY"
+labels: ["type/epic", "area/sor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 3
+        Priority: P1
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Route child orders to NBBO venues with depth splitting.
+        
+            ## Scope
+            In scope:
+            - NBBO routing policy
+        - Depth-based splits
+        
+            Out of scope:
+            - Cost-aware routing
+        
+            ## Acceptance Criteria
+            - [ ] Routing outputs consistent
+        - [ ] Fallback logic defined
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - NBBO routing policy
+        - Depth-based splits
+        
+            Out of scope:
+            - Cost-aware routing
+        
+            ## Acceptance Criteria
+            - [ ] Routing outputs consistent
+        - [ ] Fallback logic defined
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Routing outputs consistent
+        - [ ] Fallback logic defined
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/SMART_ROUTER.md
+    validations:
+      required: false

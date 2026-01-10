@@ -1,0 +1,75 @@
+name: Epic - Type hints and docstrings
+description: Template for Type hints and docstrings.
+title: "[EPIC] Type hints and docstrings"
+labels: ["type/epic", "area/docs"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Cross-Cutting
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add type hints and docstrings to core modules.
+        
+            ## Scope
+            In scope:
+            - Type hints in core classes
+        - Docstrings on public APIs
+        
+            Out of scope:
+            - Full mypy coverage
+        
+            ## Acceptance Criteria
+            - [ ] Type hints present
+        - [ ] Docstrings updated
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Type hints in core classes
+        - Docstrings on public APIs
+        
+            Out of scope:
+            - Full mypy coverage
+        
+            ## Acceptance Criteria
+            - [ ] Type hints present
+        - [ ] Docstrings updated
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Type hints present
+        - [ ] Docstrings updated
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

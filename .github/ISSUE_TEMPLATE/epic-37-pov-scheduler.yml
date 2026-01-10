@@ -1,0 +1,75 @@
+name: Epic - POV Scheduler
+description: Template for POV Scheduler.
+title: "[EPIC] POV Scheduler"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 5
+        Priority: P3
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Implement POV scheduling.
+        
+            ## Scope
+            In scope:
+            - Dynamic child sizing
+        - Participation cap
+        
+            Out of scope:
+            - Signal-aware logic
+        
+            ## Acceptance Criteria
+            - [ ] POV produces child orders
+        - [ ] Cap enforced
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Dynamic child sizing
+        - Participation cap
+        
+            Out of scope:
+            - Signal-aware logic
+        
+            ## Acceptance Criteria
+            - [ ] POV produces child orders
+        - [ ] Cap enforced
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] POV produces child orders
+        - [ ] Cap enforced
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

@@ -1,0 +1,75 @@
+name: Epic - CI and pytest skeleton
+description: Template for CI and pytest skeleton.
+title: "[EPIC] CI and pytest skeleton"
+labels: ["type/epic", "area/tests"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 0
+        Priority: P1
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Set up baseline testing harness and CI workflow.
+        
+            ## Scope
+            In scope:
+            - pytest config
+        - basic CI workflow
+        
+            Out of scope:
+            - Full coverage
+        
+            ## Acceptance Criteria
+            - [ ] pytest runs in CI
+        - [ ] Sample test passes
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - pytest config
+        - basic CI workflow
+        
+            Out of scope:
+            - Full coverage
+        
+            ## Acceptance Criteria
+            - [ ] pytest runs in CI
+        - [ ] Sample test passes
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] pytest runs in CI
+        - [ ] Sample test passes
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

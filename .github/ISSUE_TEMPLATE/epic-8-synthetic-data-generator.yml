@@ -1,0 +1,75 @@
+name: Epic - Synthetic data generator
+description: Template for Synthetic data generator.
+title: "[EPIC] Synthetic data generator"
+labels: ["type/epic", "area/data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P1
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Generate deterministic synthetic event streams for tests and demos.
+        
+            ## Scope
+            In scope:
+            - CLI generator
+        - Deterministic seeding
+        
+            Out of scope:
+            - Complex synthetic realism
+        
+            ## Acceptance Criteria
+            - [ ] Synthetic data conforms to schema
+        - [ ] Generator is reproducible with seed
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - CLI generator
+        - Deterministic seeding
+        
+            Out of scope:
+            - Complex synthetic realism
+        
+            ## Acceptance Criteria
+            - [ ] Synthetic data conforms to schema
+        - [ ] Generator is reproducible with seed
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Synthetic data conforms to schema
+        - [ ] Generator is reproducible with seed
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+    validations:
+      required: false

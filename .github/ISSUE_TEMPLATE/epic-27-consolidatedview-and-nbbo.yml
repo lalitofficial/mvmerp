@@ -1,0 +1,75 @@
+name: Epic - ConsolidatedView and NBBO
+description: Template for ConsolidatedView and NBBO.
+title: "[EPIC] ConsolidatedView and NBBO"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 3
+        Priority: P1
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Build consolidated market view and NBBO computation.
+        
+            ## Scope
+            In scope:
+            - NBBO computation
+        - Consolidated depth
+        
+            Out of scope:
+            - Latency simulation
+        
+            ## Acceptance Criteria
+            - [ ] NBBO correct across venues
+        - [ ] Snapshot API documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - NBBO computation
+        - Consolidated depth
+        
+            Out of scope:
+            - Latency simulation
+        
+            ## Acceptance Criteria
+            - [ ] NBBO correct across venues
+        - [ ] Snapshot API documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] NBBO correct across venues
+        - [ ] Snapshot API documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

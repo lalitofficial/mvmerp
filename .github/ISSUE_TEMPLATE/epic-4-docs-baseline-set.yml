@@ -1,0 +1,77 @@
+name: Epic - Docs baseline set
+description: Template for Docs baseline set.
+title: "[EPIC] Docs baseline set"
+labels: ["type/epic", "area/docs"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 0
+        Priority: P1
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Ensure core docs set is present and cross-linked.
+        
+            ## Scope
+            In scope:
+            - README + docs/ set
+        
+            Out of scope:
+            - New research content
+        
+            ## Acceptance Criteria
+            - [ ] Docs list complete
+        - [ ] Docs referenced from README
+        
+            ## References
+            - docs/ARCHITECTURE.md
+        - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - README + docs/ set
+        
+            Out of scope:
+            - New research content
+        
+            ## Acceptance Criteria
+            - [ ] Docs list complete
+        - [ ] Docs referenced from README
+        
+            ## References
+            - docs/ARCHITECTURE.md
+        - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Docs list complete
+        - [ ] Docs referenced from README
+        
+            ## References
+            - docs/ARCHITECTURE.md
+        - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+        - docs/ROADMAP.md
+    validations:
+      required: false

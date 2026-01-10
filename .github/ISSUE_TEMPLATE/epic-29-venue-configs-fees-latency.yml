@@ -1,0 +1,75 @@
+name: Epic - Venue configs (fees/latency)
+description: Template for Venue configs (fees/latency).
+title: "[EPIC] Venue configs (fees/latency)"
+labels: ["type/epic", "area/config"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 3
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add venue configuration for fees and latency.
+        
+            ## Scope
+            In scope:
+            - Venue config schema
+        - Config loader support
+        
+            Out of scope:
+            - Dynamic updates
+        
+            ## Acceptance Criteria
+            - [ ] Venue configs loaded
+        - [ ] Defaults documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Venue config schema
+        - Config loader support
+        
+            Out of scope:
+            - Dynamic updates
+        
+            ## Acceptance Criteria
+            - [ ] Venue configs loaded
+        - [ ] Defaults documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Venue configs loaded
+        - [ ] Defaults documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

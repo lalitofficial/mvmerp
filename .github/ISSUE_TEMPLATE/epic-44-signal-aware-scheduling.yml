@@ -1,0 +1,75 @@
+name: Epic - Signal-aware scheduling
+description: Template for Signal-aware scheduling.
+title: "[EPIC] Signal-aware scheduling"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 6
+        Priority: P3
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Adjust scheduling based on signals.
+        
+            ## Scope
+            In scope:
+            - Signal input
+        - Aggressiveness adjustment
+        
+            Out of scope:
+            - Full risk model
+        
+            ## Acceptance Criteria
+            - [ ] Schedule changes with signal
+        - [ ] Tests on synthetic
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Signal input
+        - Aggressiveness adjustment
+        
+            Out of scope:
+            - Full risk model
+        
+            ## Acceptance Criteria
+            - [ ] Schedule changes with signal
+        - [ ] Tests on synthetic
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Schedule changes with signal
+        - [ ] Tests on synthetic
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

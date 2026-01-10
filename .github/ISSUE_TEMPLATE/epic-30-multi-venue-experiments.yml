@@ -1,0 +1,75 @@
+name: Epic - Multi-venue experiments
+description: Template for Multi-venue experiments.
+title: "[EPIC] Multi-venue experiments"
+labels: ["type/epic", "area/notebooks"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 3
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Compare single vs multi-venue execution.
+        
+            ## Scope
+            In scope:
+            - Baseline experiment notebook
+        - Metrics comparison
+        
+            Out of scope:
+            - Model-based routing
+        
+            ## Acceptance Criteria
+            - [ ] Results documented
+        - [ ] Plots saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Baseline experiment notebook
+        - Metrics comparison
+        
+            Out of scope:
+            - Model-based routing
+        
+            ## Acceptance Criteria
+            - [ ] Results documented
+        - [ ] Plots saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Results documented
+        - [ ] Plots saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

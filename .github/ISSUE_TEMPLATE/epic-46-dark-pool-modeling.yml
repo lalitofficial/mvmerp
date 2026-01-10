@@ -1,0 +1,75 @@
+name: Epic - Dark pool modeling
+description: Template for Dark pool modeling.
+title: "[EPIC] Dark pool modeling"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 7
+        Priority: P3
+        Effort: L
+        Risk: High
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Introduce dark pool execution modeling.
+        
+            ## Scope
+            In scope:
+            - Hidden venue modeling
+        - Midpoint trades
+        
+            Out of scope:
+            - Regulatory reporting
+        
+            ## Acceptance Criteria
+            - [ ] Dark venue added
+        - [ ] Metrics include dark fills
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Hidden venue modeling
+        - Midpoint trades
+        
+            Out of scope:
+            - Regulatory reporting
+        
+            ## Acceptance Criteria
+            - [ ] Dark venue added
+        - [ ] Metrics include dark fills
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Dark venue added
+        - [ ] Metrics include dark fills
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

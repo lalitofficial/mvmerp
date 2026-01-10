@@ -1,0 +1,75 @@
+name: Epic - MatchingEngine L2
+description: Template for MatchingEngine L2.
+title: "[EPIC] MatchingEngine L2"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Apply events and execute market orders on L2 book.
+        
+            ## Scope
+            In scope:
+            - ADD/CANCEL/TRADE handling
+        - Market order matching
+        
+            Out of scope:
+            - L3 queue modeling
+        
+            ## Acceptance Criteria
+            - [ ] Trades emitted for market orders
+        - [ ] Book depth updated correctly
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - ADD/CANCEL/TRADE handling
+        - Market order matching
+        
+            Out of scope:
+            - L3 queue modeling
+        
+            ## Acceptance Criteria
+            - [ ] Trades emitted for market orders
+        - [ ] Book depth updated correctly
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Trades emitted for market orders
+        - [ ] Book depth updated correctly
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

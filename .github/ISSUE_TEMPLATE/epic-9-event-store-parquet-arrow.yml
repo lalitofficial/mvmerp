@@ -1,0 +1,75 @@
+name: Epic - Event store (Parquet/Arrow)
+description: Template for Event store (Parquet/Arrow).
+title: "[EPIC] Event store (Parquet/Arrow)"
+labels: ["type/epic", "area/data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Persist canonical events in Parquet/Arrow with partitioning.
+        
+            ## Scope
+            In scope:
+            - Writer with symbol/date/venue partitions
+        - Reader utilities
+        
+            Out of scope:
+            - Schema evolution tooling
+        
+            ## Acceptance Criteria
+            - [ ] Parquet layout matches docs
+        - [ ] ReplayEngine can read events
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Writer with symbol/date/venue partitions
+        - Reader utilities
+        
+            Out of scope:
+            - Schema evolution tooling
+        
+            ## Acceptance Criteria
+            - [ ] Parquet layout matches docs
+        - [ ] ReplayEngine can read events
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Parquet layout matches docs
+        - [ ] ReplayEngine can read events
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+    validations:
+      required: false

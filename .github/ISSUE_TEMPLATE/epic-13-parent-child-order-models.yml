@@ -1,0 +1,75 @@
+name: Epic - Parent/Child order models
+description: Template for Parent/Child order models.
+title: "[EPIC] Parent/Child order models"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Define parent/child order structures and validation.
+        
+            ## Scope
+            In scope:
+            - ParentOrder constraints
+        - ChildOrder fields
+        
+            Out of scope:
+            - Venue-specific orders
+        
+            ## Acceptance Criteria
+            - [ ] Validation errors surfaced
+        - [ ] State tracked for remaining qty
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - ParentOrder constraints
+        - ChildOrder fields
+        
+            Out of scope:
+            - Venue-specific orders
+        
+            ## Acceptance Criteria
+            - [ ] Validation errors surfaced
+        - [ ] State tracked for remaining qty
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Validation errors surfaced
+        - [ ] State tracked for remaining qty
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

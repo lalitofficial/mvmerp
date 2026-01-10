@@ -1,0 +1,73 @@
+name: Epic - Router model integration
+description: Template for Router model integration.
+title: "[EPIC] Router model integration"
+labels: ["type/epic", "area/sor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 6
+        Priority: P3
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Use model outputs in routing decisions.
+        
+            ## Scope
+            In scope:
+            - Fill-prob aware routing
+        
+            Out of scope:
+            - RL routing
+        
+            ## Acceptance Criteria
+            - [ ] Router consumes model outputs
+        - [ ] Fallback behavior defined
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Fill-prob aware routing
+        
+            Out of scope:
+            - RL routing
+        
+            ## Acceptance Criteria
+            - [ ] Router consumes model outputs
+        - [ ] Fallback behavior defined
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Router consumes model outputs
+        - [ ] Fallback behavior defined
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/SMART_ROUTER.md
+    validations:
+      required: false

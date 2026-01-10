@@ -1,0 +1,79 @@
+name: Epic - Execution run orchestrator
+description: Template for Execution run orchestrator.
+title: "[EPIC] Execution run orchestrator"
+labels: ["type/epic", "area/sim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Wire replay, matching, scheduler, and metrics into a run loop.
+        
+            ## Scope
+            In scope:
+            - Main simulation loop
+        - Run termination conditions
+        
+            Out of scope:
+            - Multi-venue routing
+        
+            ## Acceptance Criteria
+            - [ ] Single-venue run completes
+        - [ ] Trades and metrics recorded
+        
+            ## References
+            - docs/ARCHITECTURE.md
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Main simulation loop
+        - Run termination conditions
+        
+            Out of scope:
+            - Multi-venue routing
+        
+            ## Acceptance Criteria
+            - [ ] Single-venue run completes
+        - [ ] Trades and metrics recorded
+        
+            ## References
+            - docs/ARCHITECTURE.md
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Single-venue run completes
+        - [ ] Trades and metrics recorded
+        
+            ## References
+            - docs/ARCHITECTURE.md
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

@@ -1,0 +1,75 @@
+name: Epic - Model evaluation suite
+description: Template for Model evaluation suite.
+title: "[EPIC] Model evaluation suite"
+labels: ["type/epic", "area/research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 6
+        Priority: P3
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Evaluate model-driven vs baseline execution.
+        
+            ## Scope
+            In scope:
+            - Evaluation scripts
+        - Comparison reports
+        
+            Out of scope:
+            - External benchmarks
+        
+            ## Acceptance Criteria
+            - [ ] Report generated
+        - [ ] Metrics comparisons saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Evaluation scripts
+        - Comparison reports
+        
+            Out of scope:
+            - External benchmarks
+        
+            ## Acceptance Criteria
+            - [ ] Report generated
+        - [ ] Metrics comparisons saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Report generated
+        - [ ] Metrics comparisons saved
+        
+            ## References
+            - docs/ROADMAP.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ROADMAP.md
+    validations:
+      required: false

@@ -1,0 +1,75 @@
+name: Epic - Metrics core (IS, slippage, fill)
+description: Template for Metrics core (IS, slippage, fill).
+title: "[EPIC] Metrics core (IS, slippage, fill)"
+labels: ["type/epic", "area/metrics"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Compute core execution metrics and output summary.
+        
+            ## Scope
+            In scope:
+            - IS, slippage, fill rate
+        - metrics.json
+        
+            Out of scope:
+            - Advanced TCA
+        
+            ## Acceptance Criteria
+            - [ ] Metrics match formulas
+        - [ ] metrics.json written per run
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - IS, slippage, fill rate
+        - metrics.json
+        
+            Out of scope:
+            - Advanced TCA
+        
+            ## Acceptance Criteria
+            - [ ] Metrics match formulas
+        - [ ] metrics.json written per run
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Metrics match formulas
+        - [ ] metrics.json written per run
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/METRICS.md
+    validations:
+      required: false

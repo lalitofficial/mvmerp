@@ -1,0 +1,75 @@
+name: Epic - Logging and diagnostics
+description: Template for Logging and diagnostics.
+title: "[EPIC] Logging and diagnostics"
+labels: ["type/epic", "area/infra"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Cross-Cutting
+        Priority: P2
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add structured logging for simulation and routing.
+        
+            ## Scope
+            In scope:
+            - Structured logging setup
+        - Decision logs
+        
+            Out of scope:
+            - Full observability stack
+        
+            ## Acceptance Criteria
+            - [ ] Logs emitted per run
+        - [ ] Router decisions logged
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Structured logging setup
+        - Decision logs
+        
+            Out of scope:
+            - Full observability stack
+        
+            ## Acceptance Criteria
+            - [ ] Logs emitted per run
+        - [ ] Router decisions logged
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Logs emitted per run
+        - [ ] Router decisions logged
+        
+            ## References
+            - docs/SMART_ROUTER.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/SMART_ROUTER.md
+    validations:
+      required: false

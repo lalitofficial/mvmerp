@@ -1,0 +1,75 @@
+name: Epic - Multi-venue ReplayEngine
+description: Template for Multi-venue ReplayEngine.
+title: "[EPIC] Multi-venue ReplayEngine"
+labels: ["type/epic", "area/sim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 3
+        Priority: P1
+        Effort: L
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Merge multi-venue event streams with global clock.
+        
+            ## Scope
+            In scope:
+            - Merge events across venues
+        - Deterministic ordering
+        
+            Out of scope:
+            - Routing policies
+        
+            ## Acceptance Criteria
+            - [ ] Global merge works
+        - [ ] Unit tests for merge
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Merge events across venues
+        - Deterministic ordering
+        
+            Out of scope:
+            - Routing policies
+        
+            ## Acceptance Criteria
+            - [ ] Global merge works
+        - [ ] Unit tests for merge
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Global merge works
+        - [ ] Unit tests for merge
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

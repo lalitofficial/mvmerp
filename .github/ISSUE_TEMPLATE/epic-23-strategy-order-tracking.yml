@@ -1,0 +1,75 @@
+name: Epic - Strategy order tracking
+description: Template for Strategy order tracking.
+title: "[EPIC] Strategy order tracking"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 2
+        Priority: P1
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Track strategy orders and allow cancellation.
+        
+            ## Scope
+            In scope:
+            - Client/internal ID mapping
+        - Cancel support
+        
+            Out of scope:
+            - Multi-parent tracking
+        
+            ## Acceptance Criteria
+            - [ ] Strategy orders tagged
+        - [ ] Cancel removes resting order
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Client/internal ID mapping
+        - Cancel support
+        
+            Out of scope:
+            - Multi-parent tracking
+        
+            ## Acceptance Criteria
+            - [ ] Strategy orders tagged
+        - [ ] Cancel removes resting order
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Strategy orders tagged
+        - [ ] Cancel removes resting order
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

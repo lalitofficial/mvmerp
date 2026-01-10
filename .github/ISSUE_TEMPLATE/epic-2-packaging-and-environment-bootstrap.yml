@@ -1,0 +1,75 @@
+name: Epic - Packaging and environment bootstrap
+description: Template for Packaging and environment bootstrap.
+title: "[EPIC] Packaging and environment bootstrap"
+labels: ["type/epic", "area/infra"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 0
+        Priority: P0
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Define Python packaging, dependencies, and environment scaffolding.
+        
+            ## Scope
+            In scope:
+            - pyproject.toml or requirements.txt
+        - .env.example
+        
+            Out of scope:
+            - Runtime optimization
+        
+            ## Acceptance Criteria
+            - [ ] Dependencies declared for core modules
+        - [ ] Local setup documented
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - pyproject.toml or requirements.txt
+        - .env.example
+        
+            Out of scope:
+            - Runtime optimization
+        
+            ## Acceptance Criteria
+            - [ ] Dependencies declared for core modules
+        - [ ] Local setup documented
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Dependencies declared for core modules
+        - [ ] Local setup documented
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - README.md
+    validations:
+      required: false

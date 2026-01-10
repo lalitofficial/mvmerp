@@ -1,0 +1,75 @@
+name: Epic - Fee-aware metrics and PnL breakdown
+description: Template for Fee-aware metrics and PnL breakdown.
+title: "[EPIC] Fee-aware metrics and PnL breakdown"
+labels: ["type/epic", "area/metrics"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 4
+        Priority: P2
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add venue PnL and cost breakdown metrics.
+        
+            ## Scope
+            In scope:
+            - Per-venue metrics
+        - Fee adjustments
+        
+            Out of scope:
+            - Portfolio metrics
+        
+            ## Acceptance Criteria
+            - [ ] Metrics output includes fees
+        - [ ] Venue breakdown present
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Per-venue metrics
+        - Fee adjustments
+        
+            Out of scope:
+            - Portfolio metrics
+        
+            ## Acceptance Criteria
+            - [ ] Metrics output includes fees
+        - [ ] Venue breakdown present
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Metrics output includes fees
+        - [ ] Venue breakdown present
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/METRICS.md
+    validations:
+      required: false

@@ -1,0 +1,69 @@
+name: Epic - VWAP approximation scheduler
+description: Template for VWAP approximation scheduler.
+title: "[EPIC] VWAP approximation scheduler"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Implement VWAP scheduling using volume curves.
+        
+            ## Scope
+            In scope:
+            - Volume curve input
+        - Schedule generation
+        
+            Out of scope:
+            - Model-based volume
+        
+            ## Acceptance Criteria
+            - [ ] VWAP schedule matches curve
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Volume curve input
+        - Schedule generation
+        
+            Out of scope:
+            - Model-based volume
+        
+            ## Acceptance Criteria
+            - [ ] VWAP schedule matches curve
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] VWAP schedule matches curve
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

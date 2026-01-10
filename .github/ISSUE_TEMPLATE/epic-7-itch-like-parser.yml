@@ -1,0 +1,75 @@
+name: Epic - ITCH-like parser
+description: Template for ITCH-like parser.
+title: "[EPIC] ITCH-like parser"
+labels: ["type/epic", "area/data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Parse simplified ITCH-like messages into canonical events.
+        
+            ## Scope
+            In scope:
+            - ADD/CANCEL/TRADE mapping
+        - Symbol and price normalization
+        
+            Out of scope:
+            - Full ITCH coverage
+        
+            ## Acceptance Criteria
+            - [ ] Parser emits canonical events
+        - [ ] Unit tests cover sample messages
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - ADD/CANCEL/TRADE mapping
+        - Symbol and price normalization
+        
+            Out of scope:
+            - Full ITCH coverage
+        
+            ## Acceptance Criteria
+            - [ ] Parser emits canonical events
+        - [ ] Unit tests cover sample messages
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Parser emits canonical events
+        - [ ] Unit tests cover sample messages
+        
+            ## References
+            - docs/DATA_FORMATS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+    validations:
+      required: false

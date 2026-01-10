@@ -1,0 +1,75 @@
+name: Epic - Invariants and error handling
+description: Template for Invariants and error handling.
+title: "[EPIC] Invariants and error handling"
+labels: ["type/epic", "area/tests"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Cross-Cutting
+        Priority: P1
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add invariant checks and error handling paths.
+        
+            ## Scope
+            In scope:
+            - Invariant checks
+        - Graceful error logs
+        
+            Out of scope:
+            - Self-healing
+        
+            ## Acceptance Criteria
+            - [ ] Invariant tests added
+        - [ ] Errors logged and counted
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Invariant checks
+        - Graceful error logs
+        
+            Out of scope:
+            - Self-healing
+        
+            ## Acceptance Criteria
+            - [ ] Invariant tests added
+        - [ ] Errors logged and counted
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Invariant tests added
+        - [ ] Errors logged and counted
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

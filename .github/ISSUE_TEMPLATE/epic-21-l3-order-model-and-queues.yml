@@ -1,0 +1,75 @@
+name: Epic - L3 order model and queues
+description: Template for L3 order model and queues.
+title: "[EPIC] L3 order model and queues"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 2
+        Priority: P0
+        Effort: L
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Implement order-level queues for L3 book modeling.
+        
+            ## Scope
+            In scope:
+            - Order dataclass
+        - FIFO queues per price
+        
+            Out of scope:
+            - Hidden orders
+        
+            ## Acceptance Criteria
+            - [ ] Queue ordering preserved
+        - [ ] Orders insert/remove correctly
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Order dataclass
+        - FIFO queues per price
+        
+            Out of scope:
+            - Hidden orders
+        
+            ## Acceptance Criteria
+            - [ ] Queue ordering preserved
+        - [ ] Orders insert/remove correctly
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Queue ordering preserved
+        - [ ] Orders insert/remove correctly
+        
+            ## References
+            - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

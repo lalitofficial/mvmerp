@@ -1,0 +1,75 @@
+name: Epic - Sample configs
+description: Template for Sample configs.
+title: "[EPIC] Sample configs"
+labels: ["type/epic", "area/config"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P1
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Provide example run configs and loader validation.
+        
+            ## Scope
+            In scope:
+            - Sample YAML/TOML
+        - Config loader
+        
+            Out of scope:
+            - Config UI
+        
+            ## Acceptance Criteria
+            - [ ] Sample config runs successfully
+        - [ ] Validation errors are clear
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Sample YAML/TOML
+        - Config loader
+        
+            Out of scope:
+            - Config UI
+        
+            ## Acceptance Criteria
+            - [ ] Sample config runs successfully
+        - [ ] Validation errors are clear
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Sample config runs successfully
+        - [ ] Validation errors are clear
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

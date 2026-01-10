@@ -1,0 +1,77 @@
+name: Epic - CLI scripts baseline
+description: Template for CLI scripts baseline.
+title: "[EPIC] CLI scripts baseline"
+labels: ["type/epic", "area/scripts"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P1
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Provide CLI scripts for ingestion, simulation, and analysis.
+        
+            ## Scope
+            In scope:
+            - ingest_and_normalize
+        - run_simulation
+        - analyze_results
+        
+            Out of scope:
+            - CLI for model training
+        
+            ## Acceptance Criteria
+            - [ ] CLI args documented
+        - [ ] Scripts call into src modules
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - ingest_and_normalize
+        - run_simulation
+        - analyze_results
+        
+            Out of scope:
+            - CLI for model training
+        
+            ## Acceptance Criteria
+            - [ ] CLI args documented
+        - [ ] Scripts call into src modules
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] CLI args documented
+        - [ ] Scripts call into src modules
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - README.md
+    validations:
+      required: false

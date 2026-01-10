@@ -1,0 +1,75 @@
+name: Epic - Config validation and defaults
+description: Template for Config validation and defaults.
+title: "[EPIC] Config validation and defaults"
+labels: ["type/epic", "area/config"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Cross-Cutting
+        Priority: P1
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add schema validation and defaults for configs.
+        
+            ## Scope
+            In scope:
+            - Config schema
+        - Default handling
+        
+            Out of scope:
+            - UI configs
+        
+            ## Acceptance Criteria
+            - [ ] Invalid configs raise clear errors
+        - [ ] Defaults documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Config schema
+        - Default handling
+        
+            Out of scope:
+            - UI configs
+        
+            ## Acceptance Criteria
+            - [ ] Invalid configs raise clear errors
+        - [ ] Defaults documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Invalid configs raise clear errors
+        - [ ] Defaults documented
+        
+            ## References
+            - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false

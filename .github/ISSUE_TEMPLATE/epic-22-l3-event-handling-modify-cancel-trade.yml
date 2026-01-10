@@ -1,0 +1,79 @@
+name: Epic - L3 event handling (modify/cancel/trade)
+description: Template for L3 event handling (modify/cancel/trade).
+title: "[EPIC] L3 event handling (modify/cancel/trade)"
+labels: ["type/epic", "area/market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 2
+        Priority: P0
+        Effort: L
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Apply MODIFY/CANCEL/TRADE to L3 queues with correctness.
+        
+            ## Scope
+            In scope:
+            - Modify size reductions
+        - Trade reductions
+        
+            Out of scope:
+            - Complex replace semantics
+        
+            ## Acceptance Criteria
+            - [ ] Modify/cancel behavior matches mapping rules
+        - [ ] Trade events reduce queue
+        
+            ## References
+            - docs/DATA_FORMATS.md
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Modify size reductions
+        - Trade reductions
+        
+            Out of scope:
+            - Complex replace semantics
+        
+            ## Acceptance Criteria
+            - [ ] Modify/cancel behavior matches mapping rules
+        - [ ] Trade events reduce queue
+        
+            ## References
+            - docs/DATA_FORMATS.md
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Modify/cancel behavior matches mapping rules
+        - [ ] Trade events reduce queue
+        
+            ## References
+            - docs/DATA_FORMATS.md
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+        - docs/MATCHING_ENGINE.md
+    validations:
+      required: false

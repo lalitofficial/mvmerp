@@ -1,0 +1,72 @@
+name: Epic - Participation constraint enforcement
+description: Template for Participation constraint enforcement.
+title: "[EPIC] Participation constraint enforcement"
+labels: ["type/epic", "area/execution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 5
+        Priority: P3
+        Effort: S
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Enforce max participation across scheduling.
+        
+            ## Scope
+            In scope:
+            - Throttle logic
+        - Interval checks
+        
+            Out of scope:
+            - Portfolio risk
+        
+            ## Acceptance Criteria
+            - [ ] Participation never exceeds cap
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - Throttle logic
+        - Interval checks
+        
+            Out of scope:
+            - Portfolio risk
+        
+            ## Acceptance Criteria
+            - [ ] Participation never exceeds cap
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Participation never exceeds cap
+        
+            ## References
+            - docs/EXECUTION_ENGINE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/EXECUTION_ENGINE.md
+    validations:
+      required: false

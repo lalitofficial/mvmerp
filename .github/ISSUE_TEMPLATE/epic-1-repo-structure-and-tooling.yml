@@ -1,0 +1,80 @@
+name: Epic - Repo structure and tooling
+description: Template for Repo structure and tooling.
+title: "[EPIC] Repo structure and tooling"
+labels: ["type/epic", "area/infra"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 0
+        Priority: P0
+        Effort: S
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Create baseline repo layout and tooling to match documented architecture.
+        
+            ## Scope
+            In scope:
+            - src/, scripts/, tests/, data/, notebooks/ directories
+        - Basic repo hygiene (.gitignore)
+        - Align layout with README
+        
+            Out of scope:
+            - Feature implementation
+        
+            ## Acceptance Criteria
+            - [ ] Repo tree matches README structure
+        - [ ] Base directories exist and are committed
+        - [ ] README references are accurate
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - src/, scripts/, tests/, data/, notebooks/ directories
+        - Basic repo hygiene (.gitignore)
+        - Align layout with README
+        
+            Out of scope:
+            - Feature implementation
+        
+            ## Acceptance Criteria
+            - [ ] Repo tree matches README structure
+        - [ ] Base directories exist and are committed
+        - [ ] README references are accurate
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Repo tree matches README structure
+        - [ ] Base directories exist and are committed
+        - [ ] README references are accurate
+        
+            ## References
+            - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - README.md
+    validations:
+      required: false

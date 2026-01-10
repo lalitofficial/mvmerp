@@ -1,0 +1,75 @@
+name: Epic - FeeModel integration
+description: Template for FeeModel integration.
+title: "[EPIC] FeeModel integration"
+labels: ["type/epic", "area/metrics"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 4
+        Priority: P2
+        Effort: M
+        Risk: Medium
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Add maker/taker fee modeling.
+        
+            ## Scope
+            In scope:
+            - FeeModel dataclass
+        - Fee application per trade
+        
+            Out of scope:
+            - Rebate optimization
+        
+            ## Acceptance Criteria
+            - [ ] Fees applied consistently
+        - [ ] Fee tests pass
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - FeeModel dataclass
+        - Fee application per trade
+        
+            Out of scope:
+            - Rebate optimization
+        
+            ## Acceptance Criteria
+            - [ ] Fees applied consistently
+        - [ ] Fee tests pass
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Fees applied consistently
+        - [ ] Fee tests pass
+        
+            ## References
+            - docs/METRICS.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/METRICS.md
+    validations:
+      required: false

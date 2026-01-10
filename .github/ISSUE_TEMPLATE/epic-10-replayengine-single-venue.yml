@@ -1,0 +1,79 @@
+name: Epic - ReplayEngine single-venue
+description: Template for ReplayEngine single-venue.
+title: "[EPIC] ReplayEngine single-venue"
+labels: ["type/epic", "area/sim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phase: Phase 1
+        Priority: P0
+        Effort: M
+        Risk: Low
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      value: |
+        Stream events in timestamp order for one venue.
+        
+            ## Scope
+            In scope:
+            - peek_next_ts
+        - next() iterator
+        
+            Out of scope:
+            - Multi-venue merge
+        
+            ## Acceptance Criteria
+            - [ ] Deterministic ordering
+        - [ ] Unit tests for iterator
+        
+            ## References
+            - docs/DATA_FORMATS.md
+        - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        In scope:
+            - peek_next_ts
+        - next() iterator
+        
+            Out of scope:
+            - Multi-venue merge
+        
+            ## Acceptance Criteria
+            - [ ] Deterministic ordering
+        - [ ] Unit tests for iterator
+        
+            ## References
+            - docs/DATA_FORMATS.md
+        - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Deterministic ordering
+        - [ ] Unit tests for iterator
+        
+            ## References
+            - docs/DATA_FORMATS.md
+        - docs/ARCHITECTURE.md
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - docs/DATA_FORMATS.md
+        - docs/ARCHITECTURE.md
+    validations:
+      required: false
